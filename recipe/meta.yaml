@@ -1,6 +1,6 @@
 {% set python_min = "3.10" %}
 {% set name = "ansys-tools-visualization-interface" %}
-{% set version = "0.14.1" %}
+{% set version = "0.14.2" %}
 
 package:
   name: {{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/ansys_tools_visualization_interface-{{ version }}.tar.gz
-  sha256: 106a152d0a5bc50de810a80c1ba6365b680e806d1905f7368e2da0d8edf776ae
+  sha256: 6f41c8a1d61cf1a76b89bae5877031492d0ca90184e80504b6bc8e60d5b41be5
 
 build:
   noarch: python
